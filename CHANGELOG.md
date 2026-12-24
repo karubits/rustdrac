@@ -6,6 +6,12 @@ All notable changes to Rust Drac are recorded here, newest first, in the
 
 ## Unreleased
 
+### Added
+- A [privacy policy](PRIVACY.md), linked from the README and the winget manifest (`PrivacyUrl`).
+
+### Security
+- Updated `url`, `cookie` and `serde_json` for RustSec advisories RUSTSEC-2026-0592, -0594, -0649, -0650 and -0659, and replaced yanked releases of `serde` and `pin-project-lite`.
+
 ### Fixed
 - MegaRAC 12.61 lists every power supply twice (an unnamed FRU entry and a "PSn_Status" sensor entry with the same serial number, the latter with a garbage wattage on the R181). The Health tab and the export now show each unit once, with the sensor's name and the FRU entry's wattage. Verified on Gigabyte R163-Z32 (firmware 13.06) and R272-Z30 (12.61).
 

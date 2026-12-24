@@ -336,6 +336,10 @@ Contributions are very welcome, from bug reports to pull requests! 🙌
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the details.
 
+## Privacy
+
+No telemetry, no account, no update check: the app talks to the BMCs you add. On Windows, the Microsoft WebView2 component sends some data to Microsoft. See the [privacy policy](PRIVACY.md).
+
 ## License
 
 [MIT](LICENSE) © Karubits
